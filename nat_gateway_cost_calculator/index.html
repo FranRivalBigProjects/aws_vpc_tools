@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>nat_gateway_cost_calculator</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="container">
+<h2>Nat Gateway Cost Calculator</h2>
+
+<label>IP Range (CIDR block size)</label>
+<input id="a" type="number">
+
+<label>Subnets</label>
+<input id="b" type="number">
+
+<label>Traffic (GB/month)</label>
+<input id="c" type="number">
+
+<button onclick="calc()">Calculate</button>
+
+<div id="result"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
